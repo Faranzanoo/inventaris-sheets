@@ -1,0 +1,14 @@
+# Dependensi & hasil pengujian
+node_modules/
+coverage/
+
+# Konfigurasi clasp lokal (berisi ID script milikmu)
+.clasp.json
+.clasprc.json
+
+# Log, editor, dan OS
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

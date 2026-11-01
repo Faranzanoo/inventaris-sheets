@@ -1,0 +1,28 @@
+{
+  "name": "inventaris-sheets",
+  "version": "2.0.0",
+  "description": "Sistem inventaris sarana-prasarana sekolah berbasis Google Sheets + Apps Script, dengan data demo, kode barang permanen, dan pengujian otomatis",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": "Titan Faranzano",
+  "scripts": {
+    "test": "jest",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "google-sheets",
+    "apps-script",
+    "inventory",
+    "qr-code",
+    "jest"
+  ],
+  "devDependencies": {
+    "@types/google-apps-script": "^2.0.13",
+    "jest": "^30.5.2",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "glob": "^14.0.3",
+    "minimatch": "^11.0.3"
+  }
+}
