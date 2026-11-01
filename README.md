@@ -17,7 +17,7 @@ Repo ini berisi dua versi:
 ![Print Barcode](docs/screenshots/print_barcode.png)
 ![Jumlah Tiap Barang](docs/screenshots/jumlah_tiap_barang.png)
 ![Kategori Barang](docs/screenshots/kategori_barang.png)
-![Hasil Scan Barcode](docs/screenshots/scan_barcode.png)
+![Hasil Scan Barcode](docs/screenshots/scan_barcode.jpg)
 
 ---
 
